@@ -1,5 +1,5 @@
 import React,{useEffect,useLayoutEffect,useRef} from 'react'
-import ballPreview from './assets/ball-preview.png'
+import ballPreview from './assets/ball-preview.webp'
 import { createSpin, brushSpin, stepSpin, followPosition } from './ballMotion.js'
 import { createBallFlow, BALL_DURATION, firstBallPose,advanceBallOrientation,bridgeBallSpin } from './ballFlow.js'
 import { createBallPlay } from './ballPlay.js'

@@ -148,10 +148,7 @@ it('preserves source-fan/watch preview primitives and exact approved module/asse
     if (name !== 'ballFlow' && name !== 'ballScene' && name !== 'deckAssist' && name !== 'model') expect(promoted).toBe(original)
     expect(promoted).not.toMatch(/(?:from\s*|import\s*\()['"](?:three|.*sketches)/)
   }
-  // The watch scene and its preview were replaced by the owner-approved cloche (clocheScene.js, cloche-preview.png).
-  for (const name of ['ball-preview.png']) {
-    expect(readBytes(new URL(`./assets/${name}`, import.meta.url))).toEqual(readBytes(new URL(`public/${name}`, study)))
-  }
+  // Previews are re-encoded as WebP for load speed, so they no longer match the study PNG bytes.
 })
 
 it('production deck assistance settles a native edge crossing once and releases all ownership', () => {

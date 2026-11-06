@@ -1,6 +1,6 @@
 import React,{useEffect,useLayoutEffect,useRef} from 'react'
 // The Goal Loop card object. Historically a watch; now the owner-approved cloche (clocheScene.js).
-import clochePreview from './assets/cloche-preview.png'
+import clochePreview from './assets/cloche-preview.webp'
 import { revealStep } from './watchModel.js'
 export function Watch({active,reduced}) {
   const ref=useRef(null),poseRef=useRef({time:0,amount:0}),previewRef=useRef(null)

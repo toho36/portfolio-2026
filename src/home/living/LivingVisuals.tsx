@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react'
 import { VOLEYEVENTS } from '../../content/voleyevents'
 import { GOAL_LOOP_KITCHEN } from '../../content/goalLoop'
-import ball from '../lightTable/assets/ball-preview.png'
+import ball from '../lightTable/assets/ball-preview.webp'
 import { startContactDeparture } from './contactEnvelope'
 import './living.css'
 
