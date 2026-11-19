@@ -7,6 +7,8 @@
     { "source": "/voleyevents/", "destination": "/gameonvb", "permanent": true }
   ],
   "rewrites": [
+    { "source": "/colortotals", "destination": "/colortotals/index.html" },
+    { "source": "/colortotals/", "destination": "/colortotals/index.html" },
     { "source": "/gameonvb", "destination": "/index.html" },
     { "source": "/gameonvb/", "destination": "/index.html" },
     { "source": "/goal-loop", "destination": "/index.html" },

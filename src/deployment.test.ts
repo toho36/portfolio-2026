@@ -21,7 +21,7 @@ const notFoundSource = readFileSync(
 )
 
 describe('static deployment configuration', () => {
-  it('narrowly rewrites all three non-root routes and trailing-slash forms', () => {
+  it('narrowly rewrites SPA routes and the separate static ColorTotals overview', () => {
     const vercel = JSON.parse(vercelSource) as {
       outputDirectory: string
       redirects: { source: string; destination: string; permanent: boolean }[]
@@ -34,6 +34,8 @@ describe('static deployment configuration', () => {
       { source: '/voleyevents/', destination: '/gameonvb', permanent: true },
     ])
     expect(vercel.rewrites).toEqual([
+      { source: '/colortotals', destination: '/colortotals/index.html' },
+      { source: '/colortotals/', destination: '/colortotals/index.html' },
       { source: '/gameonvb', destination: '/index.html' },
       { source: '/gameonvb/', destination: '/index.html' },
       { source: '/goal-loop', destination: '/index.html' },

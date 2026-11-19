@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="ColorTotals proposed icon">
+<rect x="10" y="28" width="18" height="18" rx="3" fill="#dce6e0"/>
+<rect x="32" y="28" width="18" height="18" rx="3" fill="#dce6e0"/>
+<rect x="54" y="28" width="18" height="18" rx="3" fill="#1b8a61"/>
+<rect x="10" y="50" width="18" height="18" rx="3" fill="#dce6e0"/>
+<rect x="32" y="50" width="18" height="18" rx="3" fill="#1b8a61"/>
+<rect x="54" y="50" width="18" height="18" rx="3" fill="#dce6e0"/>
+<rect x="10" y="72" width="18" height="18" rx="3" fill="#1b8a61"/>
+<rect x="32" y="72" width="18" height="18" rx="3" fill="#dce6e0"/>
+<rect x="54" y="72" width="18" height="18" rx="3" fill="#dce6e0"/>
+<polygon points="84,24 120,24 120,34 97,34 115,60 97,86 120,86 120,96 84,96 84,86 102,60 84,34" fill="#20392d"/>
+</svg>

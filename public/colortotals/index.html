@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="A Google Sheets add-on for counting and summing cells by manually applied background colour.">
+  <title>ColorTotals for Google Sheets</title>
+  <link rel="icon" href="/colortotals/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/colortotals/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="wrap mast"><a class="brand" href="/colortotals/"><img src="/colortotals/icon.svg" width="32" height="32" alt="">ColorTotals</a><nav aria-label="ColorTotals pages"><a href="/colortotals/" aria-current="page">Overview</a><a href="/colortotals/privacy.html">Privacy</a><a href="/colortotals/terms.html">Terms</a><a href="/colortotals/support.html">Support</a></nav></div></header>
+  <main id="main" class="wrap">
+    <div class="intro">
+      <section aria-labelledby="title">
+        <p class="status">Release preview · not available to install</p>
+        <h1 id="title">Count and sum cells by colour.</h1>
+        <p class="lead">ColorTotals is an add-on for Google Sheets. Select a range, sample a manually applied fill colour, and write a count or sum to a separate cell.</p>
+        <p><a href="/colortotals/support.html">Read the setup guide</a></p>
+      </section>
+      <figure class="example">
+        <table>
+          <caption>Example: green cells</caption>
+          <thead><tr><th scope="col">Cell</th><th scope="col">Fill</th><th scope="col">Value</th></tr></thead>
+          <tbody><tr class="match"><th scope="row">A1</th><td>Green</td><td>10</td></tr><tr class="match"><th scope="row">A2</th><td>Green</td><td>20</td></tr><tr><th scope="row">A3</th><td>White</td><td>5</td></tr></tbody>
+        </table>
+        <div class="result"><span>COUNT <strong>2</strong></span><span>SUM <strong>30</strong></span></div>
+        <figcaption>Illustrative data, not a live spreadsheet.</figcaption>
+      </figure>
+    </div>
+    <section class="docs"><h2>What it handles</h2><p>Use a manually applied background colour, not conditional formatting or font colour. The current version supports up to three rules and 10,000 input cells in total per spreadsheet. Each rule needs an empty output cell outside the source ranges.</p><p>Automatic updates in the installed add-on are still being tested and are not promised here. Read the <a href="/colortotals/privacy.html">privacy notice</a> to see what spreadsheet data the add-on uses.</p></section>
+  </main>
+  <footer><div class="wrap">Hoang Viet To, Czech sole trader (IČO 23019999)</div></footer>
+</body>
+</html>
