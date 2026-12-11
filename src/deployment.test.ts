@@ -36,6 +36,8 @@ describe('static deployment configuration', () => {
     expect(vercel.rewrites).toEqual([
       { source: '/colortotals', destination: '/colortotals/index.html' },
       { source: '/colortotals/', destination: '/colortotals/index.html' },
+      { source: '/interni-nastroje', destination: '/interni-nastroje/index.html' },
+      { source: '/interni-nastroje/', destination: '/interni-nastroje/index.html' },
       { source: '/gameonvb', destination: '/index.html' },
       { source: '/gameonvb/', destination: '/index.html' },
       { source: '/goal-loop', destination: '/index.html' },

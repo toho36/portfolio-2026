@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Interní nástroje — Hoang Viet To</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <style>
+    :root{color-scheme:dark;--paper:#e9e7df;--muted:#b7afa0;--line:#454137;--signal:#d6b652;--bg:#090909}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--paper);font:16px/1.55 Arial,Helvetica,sans-serif}
+    .bar{position:sticky;top:0;z-index:10;background:rgba(23,24,22,.94);border-bottom:1px solid var(--line)}
+    .site-header,main{width:min(86rem,calc(100% - clamp(2rem,6vw,7rem)));margin-inline:auto}
+    .site-header{display:flex;min-height:5.5rem;align-items:center;justify-content:space-between;gap:1.5rem}
+    a{color:inherit}
+    .t{display:inline-flex;min-width:44px;min-height:44px;align-items:center;padding-inline:.75rem;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;text-underline-offset:.3em;text-decoration-thickness:1px;color:var(--muted)}
+    .t:hover{color:var(--paper)}
+    .brand{margin-left:-.75rem;font-weight:800;letter-spacing:.08em;text-decoration:none;color:var(--paper)}
+    .contact{order:1;white-space:nowrap}
+    nav{display:flex;flex-wrap:wrap;align-items:center;gap:.15rem}
+    :focus-visible{outline:2px solid var(--signal);outline-offset:3px}
+    @media (max-width:820px){.site-header{flex-wrap:wrap;align-items:flex-start;gap:0 1rem;padding-block:.5rem}.contact{order:0;margin-left:auto}nav{width:100%;margin-left:-.75rem}}
+    main{padding:clamp(2.5rem,6vw,4.5rem) 0 4rem;max-width:1120px}
+    .eyebrow{margin:0 0 1rem;color:var(--signal);font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+    h1{font-size:clamp(30px,5vw,52px);line-height:1.08;letter-spacing:-.02em;margin:0 0 1rem}
+    p{color:var(--muted);max-width:62ch;margin:0 0 2rem;font-size:17px}
+    video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:12px;border:1px solid var(--line);background:#000}
+    ul{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:1.5rem 0 2.5rem}
+    li{font-size:14px;padding:7px 14px;border-radius:999px;border:1px solid var(--line);color:var(--paper)}
+    .back{margin-left:-.75rem}
+  </style>
+</head>
+<body>
+  <div class="bar">
+    <header class="site-header">
+      <a class="t brand" href="/"><span>Hoang Viet To</span></a>
+      <a class="t contact" href="/#contact">Contact</a>
+      <nav aria-label="Primary">
+        <a class="t" href="/">Homepage</a><a class="t" href="/gameonvb">GameOnVB</a><a class="t" href="/goal-loop">Goal Loop</a><a class="t" href="/playground">Playground</a>
+      </nav>
+    </header>
+  </div>
+  <main id="main-content">
+    <p class="eyebrow">Ukázka projektu</p>
+    <h1>Interní nástroje, které mi každý den šetří čas</h1>
+    <p>15 webových aplikací se sdíleným UI kitem a jedním menu: úkoly pro AI agenty, rozdělaná práce, výkazy hodin a automatické úlohy. Navrhl jsem je, postavil s AI agenty a používám je každý den. Citlivá data jsou ve videu rozmazaná.</p>
+    <video controls playsinline preload="metadata" poster="/interni-nastroje/poster.jpg">
+      <source src="/interni-nastroje/ukazka.mp4" type="video/mp4">
+      <a href="/interni-nastroje/ukazka.mp4">Stáhnout video (MP4)</a>
+    </video>
+    <ul aria-label="Technologie">
+      <li>Python</li><li>JavaScript</li><li>SQLite</li><li>AI agenti: Claude, Codex</li><li>Testy u každé změny</li>
+    </ul>
+    <a class="t back" href="/">← Celé portfolio</a>
+  </main>
+</body>
+</html>
